@@ -1,0 +1,68 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {background-color:lightblue}
+
+#Logo {float: left;}
+#Icon {float: right;}
+#Navigation {clear: both;}
+#Navigation{border-top: solid black 1px; width:880px; padding:10px;}
+#Navigation a {margin:10px;}
+
+#LeftContent h1 {color:cornflowerblue;border-bottom: solid black 1px;}
+#LeftContent img {border: solid black 1px;padding: 3px;}
+#LeftContent {font-family:Arial; float:left; width:590px}
+
+#title {color:cornflowerblue; border-bottom:solid black 1px;}
+
+#RightContent {font-family: "Lucida Grande";float: right;width: 280px;}
+#RightContent h3 {color: dodgerblue;}
+
+#Footer {clear:both; border-top:solid black 1px;padding:0px 330px; margin:1px;}
+#Kotak{width:900px;background-color:white;margin: 0px auto;}
+
+#BoxContainer{ margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+    background: transparent;
+}
+#Box1 {float:left;
+    width: 250px;
+    border-top: solid #5f2f00 15px;
+    background-color: #e7e7e7;
+    margin-right: 35px;
+    margin-bottom: 25px}
+
+#Box2 {float:left;
+    width:250px;
+    border-top: solid #685024 15px;
+    background-color: #e7e7e7;
+    margin-right: 35px;
+    margin-bottom: 25px;}
+
+#Box3 {float:left;
+    width:250px;
+    border-top: solid #375230 15px;
+    background-color: #e7e7e7;
+    margin-right:0px;
+    margin-bottom: 25px;}
+
+#Footer {clear:both; border-top:solid black 1px;padding:0px 330px; margin:1px;}
+#Kotak{width:900px;background-color:white;margin: 0px auto;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
